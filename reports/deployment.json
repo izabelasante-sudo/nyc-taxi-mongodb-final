@@ -1,0 +1,6 @@
+{
+  "platform": "MongoDB Atlas",
+  "replica_set": true,
+  "member_count": 3,
+  "sharded_router": false
+}

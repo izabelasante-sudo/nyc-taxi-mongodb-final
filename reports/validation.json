@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "silver_rows": 79529,
+  "checks": [
+    "hourly: all group counts and numerical measures match independent pandas calculations",
+    "pickup_zones: all group counts and numerical measures match independent pandas calculations",
+    "daily: all group counts and numerical measures match independent pandas calculations",
+    "distance_bands: all group counts and numerical measures match independent pandas calculations"
+  ]
+}

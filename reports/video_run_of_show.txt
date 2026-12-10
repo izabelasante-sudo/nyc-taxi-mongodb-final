@@ -1,0 +1,34 @@
+SCREEN RECORDING PLAN — target duration 5 minutes 30 seconds
+Status: pipeline and notebook executed; use the verified findings in video_script.txt.
+
+0:00–0:35 — State the business questions and why MongoDB.
+Show the notebook title and Bronze → Silver → Gold architecture.
+Explain that flexible documents support raw ingestion, and native aggregation produces insights.
+
+0:35–1:20 — Data source and Bronze ingestion.
+Show the official TLC source, original dimensions, 100,000-row sample and seed.
+Run the ingestion cell and show a database document and count_documents output.
+Do not show .env, connection credentials, or private browser tabs.
+
+1:20–2:25 — Silver cleaning.
+Show missing-value counts, duplicate check, sequential exclusions, and final row count.
+Explain that zero observed exact duplicates is still a valid result of checking.
+Explain the analysis population: paid card/cash trips, positive charges, known zones,
+1–180 minutes, and 0–100 miles. Optional unknown values are not fabricated.
+
+2:25–3:25 — Gold aggregation.
+Show the actual hourly MongoDB pipeline and one Gold collection.
+Explain $group, $sum, $avg and $sort, and show reconciled trip totals.
+
+3:25–4:45 — Visual findings.
+Show the generated dashboard. State actual peak hour, top pickup zone, and fare-by-distance pattern.
+Read values from the executed results; do not guess or invent findings.
+Explain that counts describe a sample and that fare is not profit.
+
+4:45–5:30 — Limitations, reproducibility and close.
+State month/sample limitations, cleaning assumptions, and missing cash tips.
+Show README and scripts, and accurately identify the database topology.
+Close with the main insight and a practical follow-up question.
+
+Submission: public GitHub repository, unlisted YouTube URL, textual Canvas entry.
+Final recording must be 5–6 minutes, with readable text, using screen recording.
