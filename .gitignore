@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+.runtime/
+!data/raw/README.txt
+!data/processed/README.txt
